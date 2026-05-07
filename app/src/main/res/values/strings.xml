@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">TRAVELSAFE</string>
+    <string name="change_language">Change Language</string>
+    <string name="english">English</string>
+    <string name="hindi">Hindi (हिंदी)</string>
+    <string name="spanish">Spanish (Español)</string>
+    <string name="logout">Logout</string>
+    <string name="safe_zone">Safe Zone</string>
+    <string name="current_location">Your Current Location</string>
+    <string name="sos">SOS</string>
+    <string name="active">ACTIVE</string>
+    <string name="press_emergency">Press in Emergency</string>
+    <string name="emergency_contacted">Emergency Contacted!</string>
+    <string name="quick_safety_tools">Quick Safety Tools</string>
+    <string name="share_live">Share Live</string>
+    <string name="contacts">Contacts</string>
+    <string name="safe_route">Safe Route</string>
+    <string name="safety_tips">Safety Tips</string>
+    <string name="tip_1">Always share your live location with family.</string>
+    <string name="tip_2">Stay in well-lit areas during night travel.</string>
+    <string name="tip_3">Keep your nearest police station on speed dial.</string>
+    <string name="tip_4">Maintain phone battery above 30% when traveling.</string>
+
+    <!-- Auth Screens -->
+    <string name="tagline">Your Journey, Secured</string>
+    <string name="login_id">Login ID</string>
+    <string name="password">Password</string>
+    <string name="login_btn">LOGIN</string>
+    <string name="login_error">Please enter Login ID and Password</string>
+    <string name="go_to_register">Don\'t have an account? Register here</string>
+    <string name="select_photo_source">Select Photo Source</string>
+    <string name="choose_photo_msg">Choose how you want to add your profile photo.</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="select_country">Select Country</string>
+    <string name="aadhar_number">Aadhar Card Number</string>
+    <string name="passport_number">Passport Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register_btn">REGISTER</string>
+    <string name="reg_success">Registration Successful!\nYour Login ID is: %s</string>
+    <string name="pass_mismatch">Passwords do not match</string>
+    <string name="fill_fields_error">Please fill all fields correctly</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts_title">EMERGENCY CONTACTS</string>
+    <string name="add_new_contact">Add New Contact</string>
+    <string name="name">Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="add_contact_btn">ADD CONTACT</string>
+    <string name="your_contacts">Your Contacts</string>
+
+    <!-- Fake Call -->
+    <string name="schedule_fake_call">Schedule Fake Call</string>
+    <string name="fake_call_desc">Simulate an incoming call to leave safely.</string>
+    <string name="start_in">Start in: %d seconds</string>
+    <string name="schedule_now">SCHEDULE NOW</string>
+    <string name="scheduling">SCHEDULING...</string>
+    <string name="cancel">CANCEL</string>
+    <string name="call_scheduled_msg">Call scheduled in %d seconds</string>
+    <string name="incoming_call">Incoming Call</string>
+    <string name="fake_caller_name">Dad</string>
+    <string name="share_location_msg">I am sharing my live location with you for my safety: %s</string>
+    <string name="live_sharing_title">Live Location Sharing</string>
+    <string name="safe_route_search">Safe routes near me</string>
+</resources>

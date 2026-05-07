@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">TRAVELSAFE</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="english">अंग्रेजी (English)</string>
+    <string name="hindi">हिंदी</string>
+    <string name="spanish">स्पेनिश (Spanish)</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="safe_zone">सुरक्षित क्षेत्र</string>
+    <string name="current_location">आपका वर्तमान स्थान</string>
+    <string name="sos">एसओएस (SOS)</string>
+    <string name="active">सक्रिय</string>
+    <string name="press_emergency">आपातकाल में दबाएं</string>
+    <string name="emergency_contacted">आपातकालीन संपर्क किया गया!</string>
+    <string name="quick_safety_tools">त्वरित सुरक्षा उपकरण</string>
+    <string name="share_live">लाइव साझा करें</string>
+    <string name="contacts">संपर्क</string>
+    <string name="safe_route">सुरक्षित मार्ग</string>
+    <string name="safety_tips">सुरक्षा सुझाव</string>
+    <string name="tip_1">हमेशा अपने परिवार के साथ अपनी लाइव लोकेशन साझा करें।</string>
+    <string name="tip_2">रात में यात्रा के दौरान अच्छी रोशनी वाले क्षेत्रों में रहें।</string>
+    <string name="tip_3">अपने नजदीकी पुलिस स्टेशन को स्पीड डायल पर रखें।</string>
+    <string name="tip_4">यात्रा करते समय फोन की बैटरी 30% से ऊपर रखें।</string>
+
+    <!-- Auth Screens -->
+    <string name="tagline">आपकी यात्रा, सुरक्षित</string>
+    <string name="login_id">लॉगिन आईडी</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login_btn">लॉगिन</string>
+    <string name="login_error">कृपया लॉगिन आईडी और पासवर्ड दर्ज करें</string>
+    <string name="go_to_register">खाता नहीं है? यहाँ रजिस्टर करें</string>
+    <string name="select_photo_source">फोटो स्रोत चुनें</string>
+    <string name="choose_photo_msg">चुनें कि आप अपनी प्रोफ़ाइल फोटो कैसे जोड़ना चाहते हैं।</string>
+    <string name="camera">कैमरा</string>
+    <string name="gallery">गैलरी</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="mobile_number">मोबाइल नंबर</string>
+    <string name="select_country">देश चुनें</string>
+    <string name="aadhar_number">आधार कार्ड नंबर</string>
+    <string name="passport_number">पासपोर्ट नंबर</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="register_btn">रजिस्टर करें</string>
+    <string name="reg_success">पंजीकरण सफल!\nआपका लॉगिन आईडी है: %s</string>
+    <string name="pass_mismatch">पासवर्ड मेल नहीं खाते</string>
+    <string name="fill_fields_error">कृपया सभी फ़ील्ड सही ढंग से भरें</string>
+    <string name="already_have_account">पहले से ही एक खाता है? लॉगिन करें</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts_title">आपातकालीन संपर्क</string>
+    <string name="add_new_contact">नया संपर्क जोड़ें</string>
+    <string name="name">नाम</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="add_contact_btn">संपर्क जोड़ें</string>
+    <string name="your_contacts">आपके संपर्क</string>
+
+    <!-- Fake Call -->
+    <string name="schedule_fake_call">फेक कॉल शेड्यूल करें</string>
+    <string name="fake_call_desc">सुरक्षित रूप से बाहर निकलने के लिए आने वाली कॉल का अनुकरण करें।</string>
+    <string name="start_in">%d सेकंड में शुरू करें</string>
+    <string name="schedule_now">अभी शेड्यूल करें</string>
+    <string name="scheduling">शेड्यूलिंग...</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="call_scheduled_msg">%d सेकंड में कॉल शेड्यूल की गई</string>
+    <string name="incoming_call">आने वाली कॉल</string>
+    <string name="fake_caller_name">पापा</string>
+</resources>

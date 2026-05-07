@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">TRAVELSAFE</string>
+    <string name="change_language">Cambiar idioma</string>
+    <string name="english">Inglés (English)</string>
+    <string name="hindi">Hindi (हिंदी)</string>
+    <string name="spanish">Español</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="safe_zone">Zona segura</string>
+    <string name="current_location">Tu ubicación actual</string>
+    <string name="sos">SOS</string>
+    <string name="active">ACTIVO</string>
+    <string name="press_emergency">Presionar en emergencia</string>
+    <string name="emergency_contacted">¡Emergencia contactada!</string>
+    <string name="quick_safety_tools">Herramientas rápidas</string>
+    <string name="share_live">Compartir en vivo</string>
+    <string name="contacts">Contactos</string>
+    <string name="safe_route">Ruta segura</string>
+    <string name="safety_tips">Consejos de seguridad</string>
+    <string name="tip_1">Comparte siempre tu ubicación en vivo con tu familia.</string>
+    <string name="tip_2">Permanece en áreas bien iluminadas durante los viajes nocturnos.</string>
+    <string name="tip_3">Mantén la comisaría de policía más cercana en marcación rápida.</string>
+    <string name="tip_4">Mantén la batería del teléfono por encima del 30% al viajar.</string>
+
+    <!-- Auth Screens -->
+    <string name="tagline">Tu viaje, asegurado</string>
+    <string name="login_id">ID de inicio de sesión</string>
+    <string name="password">Contraseña</string>
+    <string name="login_btn">INICIAR SESIÓN</string>
+    <string name="login_error">Por favor, introduce el ID de inicio de sesión y la contraseña</string>
+    <string name="go_to_register">¿No tienes una cuenta? Regístrate aquí</string>
+    <string name="select_photo_source">Seleccionar fuente de foto</string>
+    <string name="choose_photo_msg">Elige cómo quieres añadir tu foto de perfil.</string>
+    <string name="camera">Cámara</string>
+    <string name="gallery">Galería</string>
+    <string name="create_account">Crear cuenta</string>
+    <string name="full_name">Nombre completo</string>
+    <string name="mobile_number">Número de móvil</string>
+    <string name="select_country">Seleccionar país</string>
+    <string name="aadhar_number">Número de tarjeta Aadhar</string>
+    <string name="passport_number">Número de pasaporte</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+    <string name="register_btn">REGISTRARSE</string>
+    <string name="reg_success">¡Registro exitoso!\nTu ID de inicio de sesión es: %s</string>
+    <string name="pass_mismatch">Las contraseñas no coinciden</string>
+    <string name="fill_fields_error">Por favor, rellena todos los campos correctamente</string>
+    <string name="already_have_account">¿Ya tienes una cuenta? Iniciar sesión</string>
+
+    <!-- Emergency Contacts -->
+    <string name="emergency_contacts_title">CONTACTOS DE EMERGENCIA</string>
+    <string name="add_new_contact">Añadir nuevo contacto</string>
+    <string name="name">Nombre</string>
+    <string name="phone_number">Número de teléfono</string>
+    <string name="add_contact_btn">AÑADIR CONTACTO</string>
+    <string name="your_contacts">Tus contactos</string>
+
+    <!-- Fake Call -->
+    <string name="schedule_fake_call">Programar llamada falsa</string>
+    <string name="fake_call_desc">Simula una llamada entrante para salir con seguridad.</string>
+    <string name="start_in">Empezar en: %d segundos</string>
+    <string name="schedule_now">PROGRAMAR AHORA</string>
+    <string name="scheduling">PROGRAMANDO...</string>
+    <string name="cancel">CANCELAR</string>
+    <string name="call_scheduled_msg">Llamada programada en %d segundos</string>
+    <string name="incoming_call">Llamada entrante</string>
+    <string name="fake_caller_name">Papá</string>
+</resources>
